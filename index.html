@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AgriSmart Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌾 AgriSmart Hub</h1>
+  <p>Smart Tools for Modern Farming Business</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🌱 Crop Recommendation</h2>
+    <select id="soil">
+      <option value="loamy">Loamy</option>
+      <option value="clay">Clay</option>
+      <option value="sandy">Sandy</option>
+    </select>
+    <button onclick="recommend()">Get Crop</button>
+    <p id="cropResult"></p>
+  </div>
+
+  <div class="card">
+    <h2>📊 Yield Calculator</h2>
+    <input type="number" id="area" placeholder="Land (hectares)">
+    <button onclick="calculateYield()">Calculate</button>
+    <p id="yieldResult"></p>
+  </div>
+
+  <div class="card">
+    <h2>💰 Profit Estimator</h2>
+    <input type="number" id="revenue" placeholder="Expected Revenue">
+    <input type="number" id="cost" placeholder="Total Cost">
+    <button onclick="calculateProfit()">Calculate Profit</button>
+    <p id="profitResult"></p>
+  </div>
+
+  <div class="card">
+    <h2>🌦️ Weather Checker</h2>
+    <input type="text" id="weather" placeholder="Enter weather (rainy/sunny)">
+    <button onclick="weatherAdvice()">Get Advice</button>
+    <p id="weatherResult"></p>
+  </div>
+
+  <div class="card">
+    <h2>📈 Market Prices</h2>
+    <select id="cropMarket">
+      <option value="maize">Maize</option>
+      <option value="rice">Rice</option>
+      <option value="wheat">Wheat</option>
+    </select>
+    <button onclick="marketPrice()">Check Price</button>
+    <p id="marketResult"></p>
+  </div>
+
+  <div class="card">
+    <h2>💧 Fertilizer Guide</h2>
+    <button onclick="fertilizer()">Show Advice</button>
+    <p id="fertilizerResult"></p>
+  </div>
+
+</div>
+
+<footer>
+  <p>©️ 2026 AgriSmart Hub | Agriculture Business Tool</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
